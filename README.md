@@ -1,7 +1,7 @@
 # 👋 Hey, I'm Abrar Shahrier Arnab  
 
 🎓 CSE Graduate  
-💻  Software Engineer | UI/UX Enthusiast | Full Stack Developer 
+💻  Software Engineer | UI/UX Enthusiast | Full Stack Developer | ERP Developer
 
 **** Working as a Software Engineer in Progeny Technologies Limited since June 2026
 
