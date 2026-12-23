@@ -22,7 +22,7 @@
 
 ### 👨‍💻 আমার সম্পর্কে (About Me)
 
-- 🔭 বর্তমানে কাজ করছি: **Web Development / Software Projects** নিয়ে
+- 🔭 Currently Working: **ERP Development** নিয়ে
 - 🌱 শিখছি: **Modern JavaScript, TypeScript, Cloud & AI Tools**
 - 💬 আমার সাথে কথা বলতে পারেন: **Frontend, Backend, UI/UX, বা Open Source** নিয়ে
 - ⚡ মজার তথ্য: কোডিংয়ের পাশাপাশি নতুন গেম বা ইন্টারঅ্যাক্টিভ অ্যাপ বানাতে ভালোবাসি!
@@ -37,7 +37,7 @@
   </a>
 </p>
 
-*(আপনি যেগুলো পারেন, `icons?i=...` এর মধ্যে কমা দিয়ে সেগুলোর নাম রাখুন, আর বাকিগুলো বাদ দিন)*
+
 
 ---
 
